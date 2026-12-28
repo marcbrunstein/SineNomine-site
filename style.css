@@ -1,9 +1,9 @@
 /* Site de Sine Nomine : même direction artistique que l'application 0.2.0 (fond gris clair, cartes blanches, actions noires, accent rouge du logo).
-   Contrastes sur blanc : encre 18 ; rouge #cc202b 5,6 ; lien 9 ; gris #5a5f66 6,4. Le rouge vif #f0353b est réservé au mot « Sine » du logo. */
+   Contrastes sur blanc : encre 18 ; rouge #cc202b 5,6 ; lien 7,9 ; gris #5d5d62 6,6. Le rouge vif #f0353b est réservé au mot « Sine » du logo. */
 :root {
-  --encre: #151515; --encre-survol: #333; --rouge: #cc202b; --rouge-logo: #f0353b; --rouge-doux: #ffe3e1;
-  --fond: #f5f7f7; --carte: #fff; --texte: #151515; --discret: #5a5f66; --bordure: #dadddf; --bordure-forte: #c4c9cd; --gris-doux: #f0f0f1;
-  --lien: #1240ab; --bleu-doux: #e6edfd; --ok: #0a7a35; --ok-fond: #e8f5ec; --alerte: #c97a10; --alerte-fond: #fff3e6; --alerte-texte: #7a4b07;
+  --encre: #151515; --encre-survol: #333; --rouge: #cc202b; --rouge-logo: #f0353b; --rouge-doux: #ffc5c2;
+  --fond: #f5f7f6; --carte: #fcfcfc; --texte: #151518; --discret: #5d5d62; --bordure: #dcdde0; --bordure-forte: #c4c9cd; --gris-doux: #f0f0f1;
+  --lien: #173ed2; --bleu-doux: #e6edfd; --ok: #00883e; --ok-fond: #e8f6ec; --alerte: #c47b15; --alerte-fond: #fff4e7; --alerte-texte: #7a4b07;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -36,7 +36,7 @@ a:hover { color: #0b2c7a; }
 
 /* Mise en page */
 main { max-width: 1120px; margin: 0 auto; padding: 2.25rem 1.25rem 3.5rem; }
-h1, h2, h3 { color: #0f0f10; line-height: 1.25; letter-spacing: -.015em; }
+h1, h2, h3 { color: var(--texte); line-height: 1.25; letter-spacing: -.015em; }
 h1 { font-size: 2.3rem; margin: 0 0 1rem; }
 h2 { font-size: 1.65rem; margin: 2.6rem 0 .9rem; }
 h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; letter-spacing: 0; }
@@ -46,7 +46,7 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; letter-spacing: 0; }
 .heros .discret { font-size: .95rem; }
 .bouton { display: inline-block; background: var(--encre); color: #fff; font-weight: 600; padding: .75rem 1.5rem; border-radius: 9px; text-decoration: none; border: 1px solid var(--encre); font-size: 1.02rem; font-family: inherit; cursor: pointer; }
 .bouton:hover { background: var(--encre-survol); color: #fff; }
-.bouton[aria-disabled="true"], .bouton:disabled { background: #e3e5e7; border-color: #e3e5e7; color: #5a5f66; cursor: not-allowed; }
+.bouton[aria-disabled="true"], .bouton:disabled { background: #e3e5e7; border-color: #e3e5e7; color: var(--discret); cursor: not-allowed; }
 .bouton-secondaire, .bouton-contour { background: var(--carte); color: var(--encre); border-color: var(--bordure-forte); }
 .bouton-secondaire { margin-left: .75rem; }
 .bouton-secondaire:hover, .bouton-contour:hover { background: var(--gris-doux); color: var(--encre); border-color: #8d9399; }
@@ -58,7 +58,7 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; letter-spacing: 0; }
 .etapes li { counter-increment: etape; background: var(--carte); border: 1px solid var(--bordure); border-radius: 13px; padding: 1rem 1.25rem 1rem 4.2rem; position: relative; }
 .etapes li::before { content: counter(etape); position: absolute; left: 1.1rem; top: 1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--rouge); color: #fff; font-weight: 700; display: grid; place-items: center; }
 .etapes code, code { background: var(--gris-doux); padding: .1em .4em; border-radius: 5px; font-size: .92em; }
-pre { background: var(--encre); color: #f5f7f7; padding: 1rem; border-radius: 9px; overflow-x: auto; }
+pre { background: var(--encre); color: #f5f7f6; padding: 1rem; border-radius: 9px; overflow-x: auto; }
 pre code { background: none; padding: 0; }
 .alerte { background: var(--alerte-fond); border-left: 4px solid var(--alerte); color: var(--alerte-texte); padding: 1rem 1.25rem; border-radius: 9px; margin: 1.5rem 0; }
 .alerte a { color: inherit; }
@@ -76,7 +76,7 @@ thead th { background: var(--gris-doux); }
 .texte-long { max-width: 74ch; }
 
 /* Pied de page */
-.pied { background: var(--carte); color: var(--discret); border-top: 1px solid var(--bordure); }
+.pied { background: #e8eef2; color: var(--discret); border-top: 1px solid var(--bordure); }
 .pied-interieur { max-width: 1120px; margin: 0 auto; padding: 1.6rem 1.25rem; display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; font-size: .92rem; }
 .pied a { color: var(--encre); }
 .pied img { height: 44px; width: auto; border-radius: 6px; }
@@ -119,7 +119,7 @@ section { margin-bottom: .5rem; }
 .champ label { display: block; font-weight: 700; margin-bottom: .3rem; }
 .oblig { font-weight: 400; color: var(--discret); font-size: .92rem; }
 .champ input, .champ select, .champ textarea { width: 100%; font: inherit; padding: .6rem .75rem; border: 1px solid var(--bordure-forte); border-radius: 9px; background: #fff; color: var(--texte); }
-.champ [aria-invalid="true"] { border-color: #b3261e; }
+.champ [aria-invalid="true"] { border-color: #cc202b; }
 .erreur { color: #8c1d18; font-weight: 600; }
 .confirmation { background: var(--ok-fond); border-left: 4px solid var(--ok); color: #075b27; padding: .8rem 1rem; border-radius: 8px; font-weight: 600; }
 .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
