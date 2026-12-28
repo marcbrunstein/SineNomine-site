@@ -207,9 +207,8 @@ button.bouton:disabled { background: #cfd8de; color: #5d707e; cursor: not-allowe
 @media (max-width: 760px) { .heros-compact { padding: 1.25rem 1rem; } .heros-compact h1 { font-size: 1.5rem; } }
 
 /* Logo de l'en-tête : bandeau recadré sur le mot-symbole (sans le coin blanc), plus grand ; le texte redondant est masqué (l'image porte l'intitulé) */
-.marque img { width: 120px; height: 56px; object-fit: cover; object-position: 50% 49%; border-radius: 4px; }
-.marque span { display: none; }
-@media (max-width: 760px) { .marque img { width: 100px; height: 47px; } }
+.marque img { width: 44px; height: 44px; }
+@media (max-width: 760px) { .marque { font-size: 1.1rem; gap: .55rem; } .marque img { width: 36px; height: 36px; } }
 
 /* Licences groupées : nombre de postes */
 .postes { margin: .25rem 0 1rem 1.9rem; }
