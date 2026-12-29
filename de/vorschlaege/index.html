@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verbesserung vorschlagen | Sine Nomine</title>
+<meta name="description" content="Eine Idee zur Verbesserung von Sine Nomine? Senden Sie uns Ihren Vorschlag.">
+<link rel="canonical" href="https://www.sinenomine.app/de/vorschlaege/">
+<link rel="alternate" hreflang="fr" href="https://www.sinenomine.app/suggestions/">
+<link rel="alternate" hreflang="en" href="https://www.sinenomine.app/en/suggestions/">
+<link rel="alternate" hreflang="de" href="https://www.sinenomine.app/de/vorschlaege/">
+<link rel="alternate" hreflang="x-default" href="https://www.sinenomine.app/suggestions/">
+<link rel="icon" href="/assets/sine-nomine.ico">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:site_name" content="Sine Nomine">
+<meta property="og:title" content="Verbesserung vorschlagen | Sine Nomine">
+<meta property="og:description" content="Eine Idee zur Verbesserung von Sine Nomine? Senden Sie uns Ihren Vorschlag.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sinenomine.app/de/vorschlaege/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://www.sinenomine.app/assets/sine-nomine.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.sinenomine.app/#editeur","name":"Habeas Corpus","legalName":"HABEAS CORPUS","url":"https://www.sinenomine.app/","logo":"https://www.sinenomine.app/assets/habeas-corpus.png","email":"contact@sinenomine.app","telephone":"+33 1 89 16 73 22","vatID":"FR17898734231","taxID":"898734231","address":{"@type":"PostalAddress","streetAddress":"5 route du Bosc André","postalCode":"27230","addressLocality":"Saint-Germain-la-Campagne","addressCountry":"FR"}}</script>
+</head>
+<body>
+<a class="aller-contenu" href="#contenu">Zum Inhalt springen</a>
+<header class="entete"><div class="entete-interieur">
+<a class="marque" href="/de/"><img src="/assets/sine-nomine.png" alt="" width="46" height="46"><span><strong><span class="sine">Sine</span> Nomine</strong><small>Lokale Anonymisierung</small></span></a>
+<nav class="menu" aria-label="Menü"><a href="/de/">Startseite</a><a class="menu-achat" href="/de/kaufen/">Kaufen</a><a href="/de/installieren/">Installieren</a><a href="/de/faq/">Häufige Fragen</a><span class="langue"><a href="/suggestions/" hreflang="fr" lang="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/suggestions/" hreflang="en" lang="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg></a><a href="/de/vorschlaege/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch" aria-current="true"><svg viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="3" fill="#000"/><rect y="1" width="5" height="2" fill="#dd0000"/><rect y="2" width="5" height="1" fill="#ffce00"/></svg></a></span></nav>
+</div></header>
+<main id="contenu">
+
+<h1>Verbesserung vorschlagen</h1>
+<p class="texte-long chapeau">Eine Idee für Sine Nomine? Sagen Sie sie uns.</p>
+<div class="alerte"><strong>Tragen Sie in dieses Formular keine vertraulichen Daten ein</strong> (keine echten Mandantennamen, keine Dokumentauszüge). Beschreiben Sie den Bedarf allgemein.</div>
+<p class="texte-long">Ihre Vorschläge werden gelesen und geprüft. Wir können weder die Umsetzung garantieren noch einen Termin nennen. Sie bleiben vertraulich.</p>
+<form id="suggestion" class="formulaire" novalidate>
+<p id="sugg-indispo" class="alerte" hidden>Das Formular ist noch nicht mit unserem Server verbunden: Ihre Nachricht würde nicht übermittelt. Schreiben Sie uns bis dahin an <a href="mailto:contact@sinenomine.app?subject=Sine%20Nomine%20Vorschlag">contact@sinenomine.app</a>.</p>
+<div class="champ"><label for="categorie">Kategorie <span class="oblig">(Pflichtfeld)</span></label>
+<select id="categorie" name="categorie" required aria-describedby="e-categorie"><option value="">Auswählen …</option><option value="fonction">Neue Funktion</option><option value="amelioration">Verbesserung einer vorhandenen Funktion</option><option value="detection">Erkennung (Arten von Angaben, Sprachen)</option><option value="formats">Dateiformate</option><option value="ergonomie">Bedienung, Dokumentation</option><option value="autre">Sonstiges</option></select>
+<p class="erreur" id="e-categorie" hidden></p></div>
+<div class="champ"><label for="description">Ihre Idee <span class="oblig">(Pflichtfeld, 10 bis 2.000 Zeichen)</span></label>
+<textarea id="description" name="description" rows="7" maxlength="2000" required aria-describedby="e-description"></textarea>
+<p class="erreur" id="e-description" hidden></p></div>
+<div class="champ"><label for="courriel">E-Mail-Adresse <span class="oblig">(freiwillig, für eine Antwort)</span></label>
+<input id="courriel" name="courriel" type="email" autocomplete="email" maxlength="200" aria-describedby="e-courriel">
+<p class="erreur" id="e-courriel" hidden></p></div>
+<div class="piege" aria-hidden="true"><label for="site_web">Nicht ausfüllen</label><input id="site_web" name="site_web" type="text" tabindex="-1" autocomplete="off"></div>
+<p class="discret">Eine angegebene E-Mail-Adresse wird nur verwendet, um Ihnen zu Ihrem Vorschlag zu antworten. Siehe <a href="/de/datenschutz/">Datenschutzerklärung</a>.</p>
+<p id="sugg-statut" role="status" class="confirmation" hidden></p>
+<p><button type="submit" class="bouton" id="sugg-bouton">Vorschlag senden</button></p>
+</form>
+<script src="/assets/config.js"></script>
+<script src="/assets/suggestions.js"></script>
+
+</main>
+<footer class="pied"><div class="pied-interieur">
+<img src="/assets/habeas-corpus.png" alt="Habeas Corpus" height="44">
+<span>© 2026 Habeas Corpus S.A.S.<br><a href="mailto:contact@sinenomine.app">contact@sinenomine.app</a> · +33 1 89 16 73 22</span>
+<nav aria-label="Rechtliche Hinweise und nützliche Links"><a href="/de/impressum/">Impressum</a><a href="/de/datenschutz/">Datenschutz</a><a href="/de/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/de/verkaufsbedingungen/">Verkaufsbedingungen</a><a href="/de/versionen/">Versionsverlauf</a><a href="/de/vorschlaege/">Verbesserung vorschlagen</a><a href="/de/pseudonymisierung-anonymisierung/">Pseudonymisierung oder Anonymisierung?</a><a href="/de/dsgvo-ki-verordnung/">DSGVO und KI-Verordnung</a></nav>
+</div></footer>
+</body>
+</html>
